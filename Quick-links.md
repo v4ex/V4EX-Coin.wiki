@@ -1,4 +1,6 @@
-# HTTP Statuses
+# Status Codes
+
+## HTTP Status Codes
 * https://www.restapitutorial.com/httpstatuscodes.html
 
 ## WebSocket Close Codes
