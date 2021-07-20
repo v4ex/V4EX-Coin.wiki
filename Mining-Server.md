@@ -36,7 +36,7 @@
 * Who: Miner
 * Situation: Miner is trying to edit his own Mining Task by adding work information.
 
-![MINING_TASK_EDIT r3](https://user-images.githubusercontent.com/77441151/126280980-9a0b03d7-f046-4f63-8182-210cb7a4fc90.png)
+![MINING_TASK_EDIT r4](https://user-images.githubusercontent.com/77441151/126288966-ff468c03-acd8-4d2a-a70a-7e2610d6ca00.png)
 
 ## 1.5. CLEAR_EDIT
 * Who: Miner
