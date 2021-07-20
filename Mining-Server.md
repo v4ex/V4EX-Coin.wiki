@@ -19,6 +19,12 @@
 ![MINING_TASK-VIEW-MINTER r3](https://user-images.githubusercontent.com/77441151/126277066-90801815-106d-4a86-8854-3360d1c8bb16.png)
 
 
+## 1.2. INITIALIZE
+* Who: Miner
+* Situation: Miner is trying to initialize his own Mining Task.
+
+![MINING_TASK-INITIALIZE r7](https://user-images.githubusercontent.com/77441151/126277658-268e9b04-961a-449b-a0e0-cdcbc8f45259.png)
+
 
 
 
