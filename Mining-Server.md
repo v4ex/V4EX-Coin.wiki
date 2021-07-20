@@ -7,7 +7,7 @@
 * [1.3. REVERT_INITIALIZE](#13-revert_initialize)
 * [1.4. EDIT](#14-edit)
 * [1.5. CLEAR_EDIT](#15-clear_edit)
-* 1.6. SUBMIT
+* [1.6. SUBMIT](#16-submit)
 
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
