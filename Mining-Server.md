@@ -55,4 +55,4 @@
 * Who: Miner
 * Situation: Miner is trying to submit his own Mining Task for verification.
 
-![MINING_TASK-SUBMIT r2](https://user-images.githubusercontent.com/77441151/126307791-beb6c8e1-71f6-4d03-9d3b-026685fdc279.png)
+![MINING_TASK-SUBMIT r3](https://user-images.githubusercontent.com/77441151/126309828-cc01b682-99d3-4e1e-918b-832eee85012b.png)
