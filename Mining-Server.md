@@ -9,6 +9,7 @@
 * [1.5. CLEAR_EDIT](#15-clear_edit)
 * [1.6. SUBMIT](#16-submit)
 * [1.7. REVERT_SUBMIT](#17-revert_submit)
+* 1.8. RESUBMIT
 
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
@@ -67,3 +68,8 @@
 * Situation: Mining is trying to revert submit of this own Mining Task.
 
 ![MINING_TASK-REVERT_SUBMIT r3](https://user-images.githubusercontent.com/77441151/126361285-ebb4a49c-7851-46ca-b5d2-5d65c5947790.png)
+
+
+# 1.8. RESUBMIT
+
+![MINING_TASK-RESUBMIT r2](https://user-images.githubusercontent.com/77441151/126382284-70e691a1-9821-4bc2-898d-3106640ff3dc.png)
