@@ -23,7 +23,7 @@
 * Who: Miner
 * Situation: Miner is trying to initialize his own Mining Task.
 
-![MINING_TASK-INITIALIZE r7](https://user-images.githubusercontent.com/77441151/126277658-268e9b04-961a-449b-a0e0-cdcbc8f45259.png)
+![MINING_TASK-INITIALIZE r7](https://user-images.githubusercontent.com/77441151/126277967-0857e5e6-1b2e-4b9b-9f7d-81557226ec1f.png)
 
 
 
