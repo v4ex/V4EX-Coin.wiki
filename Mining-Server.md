@@ -31,7 +31,7 @@
 * Who: Miner
 * Situation: Miner is trying to initialize his own Mining Task.
 
-![MINING_TASK-INITIALIZE r7](https://user-images.githubusercontent.com/77441151/126277967-0857e5e6-1b2e-4b9b-9f7d-81557226ec1f.png)
+![MINING_TASK-INITIALIZE r8](https://user-images.githubusercontent.com/77441151/126362722-b4c2e95e-7cd9-441f-8423-754769b4418a.png)
 
 
 ## 1.3. REVERT_INITIALIZE
