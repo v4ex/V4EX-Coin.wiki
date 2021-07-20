@@ -10,7 +10,7 @@
   - Situation C: Minter is trying to view any Mining Task.
 
 ### 1.1.1. Situation A: Miner is trying to view his own Mining Task.
-![MINING_TASK-VIEW r2](https://user-images.githubusercontent.com/77441151/126275405-92406683-cc26-4466-bb04-65c4ca99ae52.png)
+![MINING_TASK-VIEW r3](https://user-images.githubusercontent.com/77441151/126275718-f2c95531-2fe4-43bf-acd0-30c26aae7195.png)
 
 ### 1.1.2. Situation B: Broker is trying to view Mining Task that with submitted work managed by the same Broker.
 
