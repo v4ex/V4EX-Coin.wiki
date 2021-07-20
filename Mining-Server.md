@@ -7,6 +7,7 @@
 * [1.3. REVERT_INITIALIZE](#13-revert_initialize)
 * [1.4. EDIT](#14-edit)
 * [1.5. CLEAR_EDIT](#15-clear_edit)
+* 1.6. SUBMIT
 
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
@@ -49,3 +50,9 @@
 * Situation: Miner is trying to clear edit of his own Mining Task.
 
 ![MINING_TASK-CLEAR_EDIT r3](https://user-images.githubusercontent.com/77441151/126293349-5fb8a008-bbf3-4648-a94b-011a050c978b.png)
+
+## 1.6. SUBMIT
+* Who: Miner
+* Situation: Miner is trying to submit his own Mining Task for verification.
+
+![MINING_TASK-SUBMIT r2](https://user-images.githubusercontent.com/77441151/126307791-beb6c8e1-71f6-4d03-9d3b-026685fdc279.png)
