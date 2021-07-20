@@ -36,13 +36,13 @@
 * Who: Miner
 * Situation: Miner is trying to revert initialization of his own Mining Task.
 
-![MINING_TASK-REVERT_INITIALIZE r2](https://user-images.githubusercontent.com/77441151/126278684-89b475ec-f110-44c9-ad09-879311a2e990.png)
+![MINING_TASK-REVERT_INITIALIZE r4](https://user-images.githubusercontent.com/77441151/126294985-c23c22ee-930c-411f-8861-607e2dad9e46.png)
 
 ## 1.4. EDIT
 * Who: Miner
 * Situation: Miner is trying to edit his own Mining Task by adding work information.
 
-![MINING_TASK_EDIT r4](https://user-images.githubusercontent.com/77441151/126288966-ff468c03-acd8-4d2a-a70a-7e2610d6ca00.png)
+![MINING_TASK_EDIT r5](https://user-images.githubusercontent.com/77441151/126294058-0af682b7-a7b8-426d-8fdc-d2a0ca9c8d95.png)
 
 ## 1.5. CLEAR_EDIT
 * Who: Miner
