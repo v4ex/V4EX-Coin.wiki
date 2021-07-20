@@ -48,4 +48,4 @@
 * Who: Miner
 * Situation: Miner is trying to clear edit of his own Mining Task.
 
-![MINING_TASK-CLEAR_EDIT](https://user-images.githubusercontent.com/77441151/126290372-15f27d75-f41a-4cf5-afd2-0da13d9a4a20.png)
+![MINING_TASK-CLEAR_EDIT r3](https://user-images.githubusercontent.com/77441151/126293349-5fb8a008-bbf3-4648-a94b-011a050c978b.png)
