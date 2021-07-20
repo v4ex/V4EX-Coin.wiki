@@ -72,4 +72,4 @@
 
 # 1.8. RESUBMIT
 
-![MINING_TASK-RESUBMIT r2](https://user-images.githubusercontent.com/77441151/126382284-70e691a1-9821-4bc2-898d-3106640ff3dc.png)
+![MINING_TASK-RESUBMIT r2](https://user-images.githubusercontent.com/77441151/126382757-83eec2da-4470-450a-a3ce-a0842a2ef37b.png)
