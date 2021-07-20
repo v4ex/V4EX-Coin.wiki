@@ -8,6 +8,7 @@
 * [1.4. EDIT](#14-edit)
 * [1.5. CLEAR_EDIT](#15-clear_edit)
 * [1.6. SUBMIT](#16-submit)
+* [1.7. REVERT_SUBMIT](#17-revert_submit)
 
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
@@ -39,11 +40,13 @@
 
 ![MINING_TASK-REVERT_INITIALIZE r4](https://user-images.githubusercontent.com/77441151/126294985-c23c22ee-930c-411f-8861-607e2dad9e46.png)
 
+
 ## 1.4. EDIT
 * Who: Miner
 * Situation: Miner is trying to edit his own Mining Task by adding work information.
 
 ![MINING_TASK_EDIT r5](https://user-images.githubusercontent.com/77441151/126294058-0af682b7-a7b8-426d-8fdc-d2a0ca9c8d95.png)
+
 
 ## 1.5. CLEAR_EDIT
 * Who: Miner
@@ -51,8 +54,16 @@
 
 ![MINING_TASK-CLEAR_EDIT r3](https://user-images.githubusercontent.com/77441151/126293349-5fb8a008-bbf3-4648-a94b-011a050c978b.png)
 
+
 ## 1.6. SUBMIT
 * Who: Miner
 * Situation: Miner is trying to submit his own Mining Task for verification.
 
 ![MINING_TASK-SUBMIT r3](https://user-images.githubusercontent.com/77441151/126309828-cc01b682-99d3-4e1e-918b-832eee85012b.png)
+
+
+## 1.7. REVERT_SUBMIT
+* Who: Miner
+* Situation: Mining is trying to revert submit of this own Mining Task.
+
+![MINING_TASK-REVERT_SUBMIT](https://user-images.githubusercontent.com/77441151/126311303-9eaa8b43-a5a9-40c1-a127-6f5aca5eeb49.png)
