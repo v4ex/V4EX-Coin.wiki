@@ -59,7 +59,7 @@
 * Who: Miner
 * Situation: Miner is trying to submit his own Mining Task for verification.
 
-![MINING_TASK-SUBMIT r3](https://user-images.githubusercontent.com/77441151/126309828-cc01b682-99d3-4e1e-918b-832eee85012b.png)
+![MINING_TASK-SUBMIT r4](https://user-images.githubusercontent.com/77441151/126361964-05861fa3-9806-4165-af64-a6ab374899e5.png)
 
 
 ## 1.7. REVERT_SUBMIT
