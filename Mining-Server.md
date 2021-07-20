@@ -26,5 +26,8 @@
 ![MINING_TASK-INITIALIZE r7](https://user-images.githubusercontent.com/77441151/126277967-0857e5e6-1b2e-4b9b-9f7d-81557226ec1f.png)
 
 
+## 1.3. REVERT_INITIALIZE
+* Who: Miner
+* Situation: Miner is trying to revert initialization of his own Mining Task.
 
-
+![MINING_TASK-REVERT_INITIALIZE r2](https://user-images.githubusercontent.com/77441151/126278684-89b475ec-f110-44c9-ad09-879311a2e990.png)
