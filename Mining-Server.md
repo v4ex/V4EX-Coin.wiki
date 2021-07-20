@@ -66,4 +66,4 @@
 * Who: Miner
 * Situation: Mining is trying to revert submit of this own Mining Task.
 
-![MINING_TASK-REVERT_SUBMIT r2](https://user-images.githubusercontent.com/77441151/126313092-e5ecadf6-2e26-4235-873c-49587c81cbfa.png)
+![MINING_TASK-REVERT_SUBMIT r3](https://user-images.githubusercontent.com/77441151/126361285-ebb4a49c-7851-46ca-b5d2-5d65c5947790.png)
