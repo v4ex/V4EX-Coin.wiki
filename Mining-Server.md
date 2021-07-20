@@ -2,6 +2,12 @@
 
 ![Purpose_Mining Server r9](https://user-images.githubusercontent.com/77441151/126193717-bf931199-9b73-4d4c-b004-9fa1664e0f24.png)
 
+* 1.1. VIEW
+* 1.2. INITIALIZE
+* 1.3. REVERT_INITIALIZE
+* 1.4. EDIT
+* 1.5. CLEAR_EDIT
+
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
 * Situations
