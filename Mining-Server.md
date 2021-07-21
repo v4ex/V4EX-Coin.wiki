@@ -11,6 +11,16 @@
 * [1.7. REVERT_SUBMIT](#17-revert_submit)
 * 1.8. APPEAL
 * 1.9. RESTART
+* 1.10. REJECT
+* 1.11. PROCEED
+* 1.12. RELEASE
+* 1.13. ATTACH
+* 1.14. CLEAR_ATTACH
+* 1.15. CONFIRM
+* 1.16. REVERT_CONFIRM
+* 1.17. APPEAL
+* 1.18. ADMIT
+* 1.19. DENY
 
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
