@@ -9,7 +9,8 @@
 * [1.5. CLEAR_EDIT](#15-clear_edit)
 * [1.6. SUBMIT](#16-submit)
 * [1.7. REVERT_SUBMIT](#17-revert_submit)
-* 1.8. RESUBMIT
+* 1.8. APPEAL
+* 1.9. RESTART
 
 ## 1.1. VIEW
 * Who: Miner, Broker, Minter
@@ -70,6 +71,7 @@
 ![MINING_TASK-REVERT_SUBMIT r3](https://user-images.githubusercontent.com/77441151/126361285-ebb4a49c-7851-46ca-b5d2-5d65c5947790.png)
 
 
-# 1.8. RESUBMIT
+# 1.8. APPEAL
 
-![MINING_TASK-RESUBMIT r2](https://user-images.githubusercontent.com/77441151/126382757-83eec2da-4470-450a-a3ce-a0842a2ef37b.png)
+# 1.9. RESTART
+
