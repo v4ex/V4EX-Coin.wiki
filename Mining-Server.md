@@ -1,6 +1,6 @@
 # 1. MINING_TASK
 
-![MiningServer_Workflow r10](https://user-images.githubusercontent.com/77441151/126461065-2d0f217f-48eb-4b4d-8240-ac6843433a2a.png)
+![MiningServer_Workflow r11](https://user-images.githubusercontent.com/77441151/126463625-88ef1b84-6ca5-400e-979c-1776623ec3de.png)
 
 * [1.1. VIEW](#11-view)
 * [1.2. INITIALIZE](#12-initialize)
