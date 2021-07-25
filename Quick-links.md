@@ -2,6 +2,9 @@
 * https://chrome.google.com/webstore/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm
 * https://chrome.google.com/webstore/detail/websocket-king-client/cbcbkhdmedgianpaifchdaddpnmgnknn
 
+# Cloudflare Workers
+## Wrangler
+* https://developers.cloudflare.com/workers/cli-wrangler/configuration
 
 # Diagrams
 * https://lucid.app/
