@@ -3,6 +3,9 @@
 * https://chrome.google.com/webstore/detail/websocket-king-client/cbcbkhdmedgianpaifchdaddpnmgnknn
 
 # Cloudflare Workers
+## Durable Objects
+* https://developers.cloudflare.com/workers/runtime-apis/durable-objects
+
 ## Wrangler
 * https://developers.cloudflare.com/workers/cli-wrangler/configuration
 
