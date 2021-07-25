@@ -8,6 +8,10 @@
 * https://app.code2flow.com/
 
 
+# JavaScript
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
+
+
 # Status Codes
 ## HTTP Status Codes
 * https://www.restapitutorial.com/httpstatuscodes.html
